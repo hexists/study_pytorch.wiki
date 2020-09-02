@@ -9,6 +9,7 @@ REPRODUCIBILITY
 
 ### code
 
+아래 코드를 전체 시작 지점에 추가하면 됨
 ```
 torch.manual_seed(random_seed)
 torch.cuda.manual_seed(random_seed)

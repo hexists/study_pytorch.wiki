@@ -42,4 +42,3 @@ PACK_PADDED_SEQUENCE
   - [가장 잘 정리됐다고 생각되는 코드](https://suzyahyah.github.io/pytorch/2019/07/01/DataLoader-Pad-Pack-Sequence.html)
   - https://gist.github.com/Tushar-N/dfca335e370a2bc3bc79876e6270099e
   - https://towardsdatascience.com/taming-lstms-variable-sized-mini-batches-and-why-pytorch-is-good-for-your-health-61d35642972e
-  - 

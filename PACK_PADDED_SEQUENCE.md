@@ -14,8 +14,9 @@ PACK_PADDED_SEQUENCE
 
 ### enforce_sorted=False 설명
 - 1.1.0 부터 지원되는 옵션입니다.
-- https://pytorch.org/docs/1.0.0/nn.html?highlight=pack_padded_sequence#torch.nn.utils.rnn.pack_padded_sequence
-- https://pytorch.org/docs/1.0.0/_modules/torch/nn/utils/rnn.html#pack_padded_sequence
+- 1.0.0 에서는 해당 옵션이 없습니다.
+  - https://pytorch.org/docs/1.0.0/nn.html?highlight=pack_padded_sequence#torch.nn.utils.rnn.pack_padded_sequence
+  - https://pytorch.org/docs/1.0.0/_modules/torch/nn/utils/rnn.html#pack_padded_sequence
 
 - enforce_sorted=True인 경우는 입력을 longest부터 넣어주면 되는데, 이 과정을 위해서는 batch를 sorting해야 합니다.
 - 공식 문서에 있는 내용입니다. [ONNX, Open Neural Network Exchange](https://yunmorning.tistory.com/17)를 위해서는 sorting이 필요하다고 합니다.

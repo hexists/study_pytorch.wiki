@@ -20,6 +20,7 @@ PACK_PADDED_SEQUENCE
 
 - enforce_sorted=True인 경우는 입력을 longest부터 넣어주면 되는데, 이 과정을 위해서는 batch를 sorting해야 합니다.
 - 공식 문서에 있는 내용입니다. [ONNX, Open Neural Network Exchange](https://yunmorning.tistory.com/17)를 위해서는 sorting이 필요하다고 합니다.
+  (ONNX에 대해서는 잘 몰라서 이 부분은 생략합니다.)
   ```
   For unsorted sequences, use enforce_sorted = False. 
   If enforce_sorted is True, the sequences should be sorted by length in a decreasing order, 

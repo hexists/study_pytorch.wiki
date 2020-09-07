@@ -8,7 +8,7 @@ pytorch & torchtext special token
 먼저, pytorch에서는 padding_value를 0으로 사용합니다.  
 ```torch.nn.utils.rnn.pad_sequence(sequences, batch_first=False, padding_value=0.0)```
 
-설명에 따르면, padded eletements의 값을 설정하는 것이라고 하고, 그 기본값은 0이라고 합니다.  
+설명에 따르면, padded eletements의 값을 설정하는 것이라고 하고, 그 **기본값은 0**이라고 합니다.  
 ```
 padding_value (float, optional) – value for padded elements. Default: 0.
 ```
@@ -16,7 +16,7 @@ padding_value (float, optional) – value for padded elements. Default: 0.
 ### torchtext의 \<pad\> 토큰 index, [ref](https://github.com/pytorch/text/blob/master/torchtext/vocab.py)
 
 코드를 보면, \<unk\>, \<pad\>가 기본값으로 설정되어 있고, specials_first=True인 경우에는 0, 1 값으로 설정됩니다.  
-<pad>의 index는 1로 설정됩니다.
+\<pad\>의 index는 1로 설정됩니다.  
 
 ```
 def __init__(self, counter, max_size=None, min_freq=1, specials=('<unk>', '<pad>'), ...)
@@ -37,7 +37,7 @@ pytorch의 padding_value 기본값 = 0
 torchtext의 \<pad\> index = 1
 ```
 
-**왜 이런 차이가 생기는지 찾아봤지만... 그 이유는 찾지 못했습니다.**
+**왜 이런 차이가 생기는지 찾아봤지만... 그 이유는 찾지 못했습니다.**  
 관련 내용이 있긴 하지만, 제가 원하는 내용은 아니였습니다. [link](https://github.com/pytorch/text/issues/320)  
 
 ### 사용방법

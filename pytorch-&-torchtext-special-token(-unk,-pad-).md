@@ -34,7 +34,7 @@ https://github.com/pytorch/text/blob/master/torchtext/vocab.py#L64-L65
 위에서 정리한대로 pytorch와 torchtext간의 \<pad\> 기본값이 다릅니다.  
 ```
 pytorch의 padding_value 기본값 = 0
-torchtext의 \<pad\> index = 1
+torchtext의 <pad> index = 1
 ```
 
 **왜 이런 차이가 생기는지 찾아봤지만... 그 이유는 찾지 못했습니다.**  

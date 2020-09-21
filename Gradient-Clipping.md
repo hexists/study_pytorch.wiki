@@ -10,7 +10,7 @@ Gradient Clipping
 RNN Backpropagation 수행시, time step 마다 기울기가 더해지고, **길이가 긴 입력의 경우 기울기가 너무 커질 수 있음**  
 그래서 threshold를 정하고, 이 값보다 커지는 gradient를 norm 값으로 나눠 학습률을 조정한다.  
 
-![참고, Why you should use gradient clipping](https://t1.daumcdn.net/cfile/tistory/99933A3359E3070020)
+![참고, Why you should use gradient clipping](https://t1.daumcdn.net/cfile/tistory/99933A3359E3070020)  
 [참고, Why you should use gradient clipping](https://t1.daumcdn.net/cfile/tistory/99933A3359E3070020)
 
 ```
@@ -19,14 +19,14 @@ g ↤ c · g/‖g‖
 g: gradient
 ‖g‖: norm(g)
 ```
-[참고, What is gradient clipping?](https://towardsdatascience.com/what-is-gradient-clipping-b8e815cdfb48)
+[참고, What is gradient clipping?](https://towardsdatascience.com/what-is-gradient-clipping-b8e815cdfb48)  
 
-방향은 유지하고, 학습률을 조정하는 것이 이 방법의 핵심이다.
+방향은 유지하고, 학습률을 조정하는 것이 이 방법의 핵심이다.  
 
-참고로, adam과 같은 동적인 학습률을 갖는 optimizer는 굳이 적용하지 않아도 된다고 한다.
-(adam을 잘 몰라서 이 부분은 일단 패스)
+참고로, adam과 같은 동적인 학습률을 갖는 optimizer는 굳이 적용하지 않아도 된다고 한다.  
+(adam을 잘 몰라서 이 부분은 일단 패스)  
 
-그리고, exploding gradient 문제가 있는 다른 network에 사용해도 무방하다고 한다.
+그리고, exploding gradient 문제가 있는 다른 network에 사용해도 무방하다고 한다.  
 
 ## pytorch에서 사용하는 방법
 

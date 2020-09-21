@@ -51,7 +51,7 @@ def train_epoch():
         optimizer.step()
 ```
 
-- grad_clip은 max_norm으로 경험적으로 값을 정해서 쓰는 것 같다(추측)
+- grad_clip은 max_norm으로 경험적으로 값을 정해서 쓰는 것 같다(추측)  
   보통 1.x로 설정하는 것 같다.
 
 ## 참고

@@ -51,6 +51,9 @@ def train_epoch():
         optimizer.step()
 ```
 
+- grad_clip은 max_norm으로 경험적으로 값을 정해서 쓰는 것 같다(추측)
+  보통 1.x로 설정하는 것 같다.
+
 ## 참고
 - [gradient clipping 설명](https://kh-kim.gitbook.io/natural-language-processing-with-pytorch/00-cover-6/05-gradient-clipping)
 - [Why you should use gradient clipping](https://dhhwang89.tistory.com/90)
